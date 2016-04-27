@@ -1,0 +1,1 @@
+Our goal is to make a working calculator using an Arduino Uno circuit board, a 4x4 matrix keypad and a Liquid-Crystal Display(LCD) which is controlled by a YwRobot Power Supply.
